@@ -58,7 +58,7 @@ int main() {
         ptr[i] = new Student(name, rollno, marks);
     }
 
-    cout << "\n--- Student Records ---\n\n";
+    cout << "\n--- Student Records ---"<<endl;
 
     for (int i = 0; i < n; i++) {
         ptr[i]->display();
